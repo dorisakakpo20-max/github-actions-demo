@@ -1,0 +1,17 @@
+name: Automatisation simple
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v3
+
+      - name: Étape automatisée
+        run: echo "GitHub Actions fonctionne correctement"
